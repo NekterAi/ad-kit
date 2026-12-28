@@ -1,0 +1,5 @@
+# lets the AI's file search see your films although git leaves them alone
+!talk/**
+!action/**
+!study/**
+!ads/**
