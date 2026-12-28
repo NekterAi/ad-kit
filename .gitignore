@@ -1,0 +1,16 @@
+# your own films, ads and downloads stay on your computer
+talk/*
+action/*
+study/*
+ads/*
+!talk/put-files-here.txt
+!action/put-files-here.txt
+!study/put-files-here.txt
+!ads/put-files-here.txt
+example/out/
+example/work/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env*

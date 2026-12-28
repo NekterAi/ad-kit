@@ -1,0 +1,17 @@
+{
+  "size": "1080x1920",
+  "say": [
+    {"clip": "example/clips/talk.mp4", "text": "Everything you're about to see I built entirely with AI.", "clean": true},
+    {"clip": "example/clips/talk.mp4", "text": "The 3D, the code, the websites, the animations, the automations, all of it.", "clean": true},
+    {"clip": "example/clips/numbers.mp4", "from": 0.3, "seconds": 1.1, "sound": -5},
+    {"clip": "example/clips/talk.mp4", "text": "some of it is just ... or not.", "clean": true}
+  ],
+  "show": [
+    {"cover": "The 3D, the code", "clip": "example/clips/room.mp4", "from": 1.6},
+    {"cover": "the websites", "clip": "example/clips/website.mp4", "from": 0.4},
+    {"cover": "the animations, the automations", "clip": "example/clips/website.mp4", "from": 5.2}
+  ],
+  "hook": {"text": ["Everything", "you're about to see"], "key": ["Everything"], "until": "about to see"},
+  "key": ["AI", "3D", "websites", "animations"],
+  "end": {"text": "Your turn", "small": "Change ad.json, build it again", "hold": 2.4, "clip": "example/clips/room-done.mp4", "from": 0.4, "sound": -12}
+}

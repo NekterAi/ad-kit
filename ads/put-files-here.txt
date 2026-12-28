@@ -1,0 +1,1 @@
+One folder for each ad, with its ad.json in it.
